@@ -112,7 +112,7 @@ jobs:
             --gst-version ${{ needs.resolve.outputs.gst_version }}
 
       - name: Check binary
-        uses: b0bbywan/odio-ci/actions/check-binary@v1.0.3
+        uses: b0bbywan/odio-ci/actions/check-binary@v1.1.0
         with:
           binary: dist/stage-${{ matrix.arch }}/libgstopenaptx.so
           arch: ${{ matrix.arch }}
